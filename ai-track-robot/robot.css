@@ -35,3 +35,9 @@
 .clarity-robot{min-height:510px;align-self:end}.robot-video{width:100%;max-width:none;left:0;right:auto;height:100%;top:-56px;bottom:auto}
 @media(min-width:761px) and (max-width:1000px){.clarity-robot{min-height:490px}}
 @media(max-width:760px){.clarity-robot{min-height:350px;align-self:center}.robot-video{top:-36px}}
+/* Match the two calculator columns to the same row height */
+.calculator-layout{align-items:stretch}.calculator-inputs,.calculator-results{align-self:stretch}
+/* Bring the complete first section closer to the navigation */
+.robot-hero.hero{padding-top:36px}
+@media(min-width:761px) and (max-width:1000px){.robot-hero.hero{padding-top:30px}}
+@media(max-width:760px){.robot-hero.hero{padding-top:24px}}
