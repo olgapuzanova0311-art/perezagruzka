@@ -41,3 +41,7 @@
 .robot-hero.hero{padding-top:36px}
 @media(min-width:761px) and (max-width:1000px){.robot-hero.hero{padding-top:30px}}
 @media(max-width:760px){.robot-hero.hero{padding-top:24px}}
+
+/* Fully rounded action buttons */
+.button,.button-lime,.button-outline,.nav .button-small,.clarity-actions .button,.final-bottom .button,.example-tabs button,.calculator-reset{border-radius:999px}
+.week-nav button{border-radius:20px}
