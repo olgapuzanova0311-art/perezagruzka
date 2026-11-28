@@ -15,7 +15,7 @@
  function begin(){clearTimeout(timer);if(manual)return;const transform=getComputedStyle(track).transform;offset=transform==='none'?0:new DOMMatrixReadOnly(transform).m41;track.style.animation='none';manual=true;paint()}
  function resume(){if(!manual||gesture||belt.classList.contains('paused')||reduced)return;const phase=-offset/width();track.style.transform='';track.style.animation='';track.style.animationDelay=`-${phase*duration}s`;manual=false}
  function later(){clearTimeout(timer);timer=setTimeout(resume,5000)}
- function step(direction){if(reduced){viewport.scrollBy({left:direction*(group.querySelector('.case-card').offsetWidth+24),behavior:'smooth'});return}begin();offset-=direction*(group.querySelector('.case-card').offsetWidth+24);paint();later()}
+ function step(direction){if(reduced){viewport.scrollBy({left:direction*(group.querySelector('.case-card').offsetWidth+24),behavior:'auto'});return}begin();offset-=direction*(group.querySelector('.case-card').offsetWidth+24);paint();later()}
  const buttons=controls.querySelectorAll('button');buttons[0].addEventListener('click',()=>step(-1));buttons[1].addEventListener('click',()=>step(1));
  viewport.style.touchAction='pan-y';
  viewport.addEventListener('pointerdown',e=>{if(e.button!==0||reduced)return;gesture={id:e.pointerId,x:e.clientX,y:e.clientY,started:false,last:e.clientX};clearTimeout(timer)});
